@@ -1,0 +1,5 @@
+.error-msg,
+.errors,
+form-status {
+	grid-column: 1 / 4;
+}
