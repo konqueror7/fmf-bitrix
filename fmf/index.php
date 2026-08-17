@@ -47,7 +47,7 @@ if (Loader::includeModule('highloadblock')) {
                 <p class="hero__course hero__course--mobile">420г. / 30 порций<br />Месячный курс</p>
                 <a class="btn btn--white js-open-modal" href="#">Купить в 1 клик</a>
             </div>
-            <img class="hero__jar" src="<?=SITE_TEMPLATE_PATH?>/assets/img/банка_суставы_1-4.png" alt="Банка Complex SW СУСТАВЫ" />
+            <img class="hero__jar" src="<?=SITE_TEMPLATE_PATH?>/assets/img/banka_sustavy_1-4.png" alt="Банка Complex SW СУСТАВЫ" />
             <p class="hero__course">420г. / 30 порций<br />Месячный курс</p>
             <div class="hero__bottom">
                 <strong>1 порция = 17 обычных капсул</strong>
@@ -60,7 +60,7 @@ if (Loader::includeModule('highloadblock')) {
         <div class="wrap">
             <h2>Комплекс для тех, кто хочет свободно двигаться и заботиться о своих суставах каждый день</h2>
             <div class="intro__grid">
-                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/суставы_4_6.png" alt="Сустав с активными компонентами" />
+                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/sustavy_4_6.png" alt="Сустав с активными компонентами" />
                 <div class="intro__text">
                     <h3>Комплекс для ежедневной нутритивной поддержки суставов и естественного обновления хрящевой ткани, помогающий сохранять подвижность и комфорт при активном образе жизни</h3>
                     <p>Это сбалансированный комплекс витаминов и микроэлементов, разработанный для ежедневного приема. Он обеспечивает питание суставов и стимулирует восстановление хряща, что дарит вам свободу движений без дискомфорта.</p>
@@ -76,7 +76,7 @@ if (Loader::includeModule('highloadblock')) {
                 <h2>Представьте, что вы каждый день даете своим суставам «витамин бодрости», который помогает им оставаться гибкими и здоровыми.</h2>
                 <p>Благодаря поддержке естественных процессов обновления тканей вы забываете о скованности и с легкостью наслаждаетесь любимым спортом или прогулками.</p>
             </div>
-            <img class="benefits__jar" src="<?=SITE_TEMPLATE_PATH?>/assets/img/банка-суставы_1-6.png" alt="Банка Complex SW СУСТАВЫ" />
+            <img class="benefits__jar" src="<?=SITE_TEMPLATE_PATH?>/assets/img/banka-sustavy_1-6.png" alt="Банка Complex SW СУСТАВЫ" />
         </div>
         <?php if ($advData->getSelectedRowsCount() > 0) : ?>
             <div class="benefits__swiper_wrapper">
@@ -100,8 +100,8 @@ if (Loader::includeModule('highloadblock')) {
     <section class="slogan page-section">
         <div class="wrap slogan__wrap">
             <div class="slogan__jars">
-                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/банка-суставы_1-6.png" alt="" />
-                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/банка-суставы_1-6.png" alt="" />
+                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/banka-sustavy_1-6.png" alt="" />
+                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/banka-sustavy_1-6.png" alt="" />
             </div>
             <h2>Питаем. Восстанавливаем. Сохраняем подвижность.</h2>
             <p>БАД «Complex SW СУСТАВЫ» от Оптисалт решает три главные задачи здоровья суставов</p>
@@ -153,7 +153,7 @@ if (Loader::includeModule('highloadblock')) {
                     <p>Ключевым преимуществом является наличие клинически значимых дозировок (например, 1250 мг глюкозамина), тогда как многие на рынке используют уменьшенные дозировки ради экономии.</p>
                 </div>
                 <picture class="compare__jar">
-                    <source srcset="<?=SITE_TEMPLATE_PATH?>/assets/img/банка-суставы-1-3.png" media="(max-width: 1440px)" type="image/png"/>
+                    <source srcset="<?=SITE_TEMPLATE_PATH?>/assets/img/banka-sustavy-1-3.png" media="(max-width: 1440px)" type="image/png"/>
                     <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/image_27.png" alt="Complex SW СУСТАВЫ" />
                 </picture>
                 <article class="compare__fact first"><img src="<?=SITE_TEMPLATE_PATH?>/assets/img/boxicons.svg" alt="" /><h3>1 порция = 17 обычных капсул</h3><p>Доза в 3 раза выше конкурентов. Достаточно одной порции в day</p></article>
@@ -166,7 +166,7 @@ if (Loader::includeModule('highloadblock')) {
         <div class="wrap price__grid">
             <article class="buy">
                 <h2>«Complex SW СУСТАВЫ»<br />для опорно-двигательного аппарата</h2>
-                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/банка_суставы-1-3.png" alt="Банка Complex SW СУСТАВЫ" />
+                <img src="<?=SITE_TEMPLATE_PATH?>/assets/img/banka_sustavy-1-3.png" alt="Банка Complex SW СУСТАВЫ" />
                 <strong>3 900 ₽</strong>
                 <span>420г. / 30 порций</span>
                 <a class="btn btn--white js-open-modal" href="#">Купить в 1 клик</a>
